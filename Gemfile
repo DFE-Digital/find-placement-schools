@@ -69,7 +69,7 @@ gem "activerecord-session_store"
 # User-Resource Permissions and Scoping
 gem "pundit"
 
-gem "okcomputer", "~> 1.19"
+gem "okcomputer", "~> 1.20"
 
 gem "dfe-analytics", github: "DFE-Digital/dfe-analytics", tag: "v1.16.3"
 
