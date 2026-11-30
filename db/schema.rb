@@ -37,9 +37,9 @@ ActiveRecord::Schema[8.1].define(version: 2026_11_24_141500) do
   end
 
   create_table "deleted_entities", id: :uuid, default: -> { "gen_random_uuid()" }, force: :cascade do |t|
-    t.string "entity_id"
-    t.string "entity_name"
-    t.jsonb "deleted_records"
+    t.string "entity_id", null: false
+    t.string "entity_name", null: false
+    t.jsonb "deleted_records", null: false
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
   end
