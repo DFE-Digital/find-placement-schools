@@ -12,5 +12,8 @@
   "devDependencies": {
     "esbuild": "^0.28.2"
   },
+  "resolutions": {
+    "tar": "^8.0.2"
+  },
   "packageManager": "yarn@4.9.2"
 }
