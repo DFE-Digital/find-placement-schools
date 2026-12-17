@@ -49,14 +49,14 @@ example_preferences = [
     appetite: "not_open",
     placement_details: {
       appetite: { appetite: "not_open" },
-      reason_not_hosting: { reasons_not_hosting: [ "Low capacity to support trainees" ] }
+      reason_not_hosting: { reasons_not_hosting: [ "Low capacity to support trainees due to staff changes" ] }
     }
   },
   {
     appetite: "not_open",
     placement_details: {
       appetite: { appetite: "not_open" },
-      reason_not_hosting: { reasons_not_hosting: [ "Not enough trained mentors" ] }
+      reason_not_hosting: { reasons_not_hosting: [ "No mentors available due to capacity" ] }
     }
   }
 ]
