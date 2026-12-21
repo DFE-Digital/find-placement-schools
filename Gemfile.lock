@@ -206,7 +206,7 @@ GEM
       activesupport (>= 6.1)
     google-apis-bigquery_v2 (0.111.0)
       google-apis-core (>= 0.15.0, < 2.a)
-    google-apis-core (1.4.4)
+    google-apis-core (1.4.7)
       addressable (~> 2.9)
       faraday (~> 2.13)
       faraday-follow_redirects (~> 0.3)
@@ -215,10 +215,10 @@ GEM
       multi_json (~> 1.21, >= 1.21.2)
       representable (~> 3.3, >= 3.3.1)
       retriable (>= 3.1, < 6.0)
-    google-cloud-bigquery (1.64.0)
+    google-cloud-bigquery (1.64.4)
       bigdecimal (>= 3.0, < 5)
       concurrent-ruby (~> 1.0)
-      google-apis-bigquery_v2 (~> 0.71)
+      google-apis-bigquery_v2 (~> 0.88)
       google-apis-core (>= 0.18, < 2)
       google-cloud-core (~> 1.6)
       googleauth (~> 1.9)
@@ -231,7 +231,7 @@ GEM
       faraday (>= 1.0, < 3.a)
     google-cloud-errors (1.7.1)
     google-logging-utils (0.2.2)
-    googleauth (1.17.10)
+    googleauth (1.18.0)
       faraday (>= 1.0, < 3.a)
       google-cloud-env (~> 2.2)
       google-logging-utils (~> 0.1)
@@ -284,7 +284,7 @@ GEM
       bindata
       faraday (~> 2.0)
       faraday-follow_redirects
-    jwt (3.4.0)
+    jwt (3.5.0)
       base64
     kramdown (2.6.1)
       rexml (>= 3.4.4)
@@ -589,7 +589,7 @@ GEM
       logger
     shoulda-matchers (8.0.1)
       activesupport (>= 7.2)
-    signet (0.22.4)
+    signet (0.22.6)
       addressable (~> 2.8)
       faraday (>= 0.17.5, < 3.a)
       jwt (>= 2.2.2, < 4.0)
@@ -735,7 +735,7 @@ DEPENDENCIES
   factory_bot_rails
   geocoder (~> 1.8)
   google-apis-bigquery_v2 (= 0.111.0)
-  google-cloud-bigquery (= 1.64.0)
+  google-cloud-bigquery (= 1.64.4)
   govuk-components
   govuk_design_system_formbuilder
   govuk_markdown
