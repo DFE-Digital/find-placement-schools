@@ -36,7 +36,7 @@ gem "thruster", require: false
 
 gem "mission_control-jobs", "~> 1.3"
 
-gem "down", "~> 5.6"
+gem "down", "~> 6.1"
 
 gem "csv", "~> 3.3"
 
