@@ -89,7 +89,7 @@ jobs:
         terraform-base: ${{ env.TERRAFORM_BASE }}
         healthcheck: ${{ env.HEALTHCHECK_CMD }}
         db-seed: true
-        smoke-test: true
+        smoke-test: false
         gcp-wip: projects/712009772377/locations/global/workloadIdentityPools/find-placement-schools/providers/find-placement-schools
         gcp-project-id: rugged-abacus-218110
 

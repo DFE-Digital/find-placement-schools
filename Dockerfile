@@ -2,8 +2,11 @@
 # builder: builds gems and node modules
 # production: runs the actual app
 
+ARG RUBY_VERSION=3.4.13
+ARG ALPINE_VERSION=3.25
+
 # Build builder image
-FROM ruby:3.4.13-alpine3.23 AS builder
+FROM ruby:${RUBY_VERSION}-alpine${ALPINE_VERSION} AS builder
 
 # RUN apk -U upgrade && \
 #     apk add --update --no-cache gcc git libc6-compat libc-dev make nodejs \
@@ -63,7 +66,7 @@ RUN rm -rf node_modules log/* tmp/* /tmp && \
     find /usr/local/bundle/gems -name "*.html" -delete
 
 # Build runtime image
-FROM ruby:3.4.13-alpine3.23 AS production
+FROM ruby:${RUBY_VERSION}-alpine${ALPINE_VERSION} AS production
 
 # The application runs from /app
 WORKDIR /app
