@@ -107,7 +107,7 @@ group :test do
   gem "selenium-webdriver"
   gem "rails-controller-testing"
   gem "shoulda-matchers"
-  gem "webmock", "~> 5.0"
+  gem "webmock", "~> 6.0"
   gem "timecop", "~> 0.9.11"
   gem "simplecov", require: false
   gem "simplecov-lcov", require: false
